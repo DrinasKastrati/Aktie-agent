@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Case 1: [BOLAGSNAMN] ([TICKER] / [BÖRS])
+## Case 1: [BOLAGSNAMN] ([TICKER] / [BÖRS])
 
 ### 1. Katalysatorn (Varför letade vi upp bolaget idag?)
 *Beskriv den specifika nyheten, rapporten eller händelsen som utlöste sökningen det senaste dygnet.*
@@ -23,10 +23,10 @@
 
 ---
 
-## 🚀 Case 2: [BOLAGSNAMN] ([TICKER] / [BÖRS])
+## Case 2: [BOLAGSNAMN] ([TICKER] / [BÖRS])
 ... [Samma struktur som ovan] ...
 
 ---
 
-## 🌍 Makro- & Sektorfaktorer att hålla koll på idag
+## Makro- & Sektorfaktorer att hålla koll på idag
 *Kort sammanfattning av räntebesked, inflationsdata eller geopolitiska händelser som kan agera med- eller motvind för dagens valda case.*
